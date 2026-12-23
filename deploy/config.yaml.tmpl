@@ -100,7 +100,7 @@ oauth:
         force-mapping: true
   # Hide models the accounts cannot use, so /v1/models lists only models that answer
   # (checked 2026-11-02; Devin list extended 2026-11-09, 2026-11-14,
-  # 2026-12-01 and 2026-12-20).
+  # 2026-12-01, 2026-12-20 and 2026-12-24).
   # Kimi: the subscription has no Kimi Code access, so every model returns 403.
   # Devin: only devin/swe-1-6-slow works; the rest return 403 "no longer available
   # for your account" (devin/swe-1-7 returns an upstream internal error).
@@ -119,11 +119,14 @@ oauth:
       - "devin/claude-opus-4-8"
       - "devin/claude-opus-5"
       - "devin/claude-opus-5-5"
+      - "devin/claude-opus-5-6"
       - "devin/claude-sonnet-4-6"
       - "devin/claude-sonnet-4-6-1m"
       - "devin/claude-sonnet-5"
       - "devin/claude-sonnet-5-5"
+      - "devin/claude-sonnet-5-6"
       - "devin/deepseek-v4-1-flash-1017"
+      - "devin/deepseek-v4-1-flash-1214"
       - "devin/deepseek-v4-flash"
       - "devin/deepseek-v4-pro"
       - "devin/ergo-1-0"
@@ -135,6 +138,7 @@ oauth:
       - "devin/gemini-4-carbon"
       - "devin/gemini-4-hydrogen"
       - "devin/gemini-4-neon"
+      - "devin/gemini-helium"
       - "devin/glm-5-2"
       - "devin/glm-5-2-1m"
       - "devin/glm-5-3"
