@@ -59,6 +59,10 @@ upstream:
 api-keys:
   claude:
     - name: claude-subscription
+      # Anthropic no longer serves this model (404 not_found_error, checked 2026-12-24).
+      # oauth.excluded-models.claude below hides it for the OAuth login.
+      excluded-models:
+        - "claude-sonnet-4-5-20250929"
       keys:
         - api-key: "__CLAUDE_TOKEN__"
 
@@ -88,10 +92,6 @@ oauth:
     claude:
       - name: "claude-haiku-4-5-20251001"
         alias: "claude-haiku-4-5"
-        fork: true
-        force-mapping: true
-      - name: "claude-sonnet-4-5-20250929"
-        alias: "claude-sonnet-4-5"
         fork: true
         force-mapping: true
       - name: "claude-opus-4-5-20251101"
@@ -176,6 +176,9 @@ oauth:
       - "devin/swe-2-flash"
       - "devin/swe-2-flash-lightning"
       - "devin/swe-2-lightning"
+    # Anthropic no longer serves this model (404 not_found_error, checked 2026-12-24).
+    claude:
+      - "claude-sonnet-4-5-20250929"
     # Codex lists it, but the ChatGPT account cannot use it (400 "not supported when using
     # Codex with a ChatGPT account", checked 2026-11-09).
     codex:
